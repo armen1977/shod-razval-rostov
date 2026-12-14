@@ -4,312 +4,254 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>3D Сход-развал в Ростове-на-Дону (Западный) | Правка кулаков и балок</title>
-  <meta name="description" content="Профессиональный 3D сход-развал в Ростове-на-Дону за 15 минут от 1 500 ₽. Правка поворотных кулаков (от 6 000 ₽) и задних балок (от 10 000 ₽) после ДТП и бордюра. Рейтинг 4.9 на Яндекс Картах.">
+  <meta name="description" content="Профессиональный 3D сход-развал в Ростове-на-Дону за 15 минут от 1 500 ₽. Правка поворотных кулаков (от 7 000 ₽) и задних балок (от 12 000 ₽). Рейтинг 4.9 на Яндекс Картах.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Навигация -->
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#top" class="brand">
-        <div class="brand-mark">3D</div>
-        <div class="brand-text">
-          <span class="brand-name">СХОД-РАЗВАЛ · РОСТОВ</span>
-          <span class="brand-loc">Гарнизонный пер., 4 · Западный (ЗЖМ)</span>
-        </div>
+  <!-- Верхняя панель -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="logo">
+        <span class="logo-main">3D СХОД-РАЗВАЛ</span>
+        <span class="logo-sub">Ростов-на-Дону · Гарнизонный пер., 4</span>
       </a>
 
-      <nav class="nav">
+      <nav class="menu">
+        <a href="#price-list">Прайс-лист</a>
         <a href="#calc">Калькулятор</a>
-        <a href="#prices">Услуги и цены</a>
-        <a href="#tech">Стенд 3D</a>
-        <a href="#reviews">Отзывы</a>
-        <a href="#contacts">Карта</a>
+        <a href="#complex">Сложный ремонт</a>
+        <a href="#contacts">Контакты</a>
       </nav>
 
-      <div class="header-actions">
-        <div class="header-hours">
-          <span class="dot-live"></span>
-          <span>Ежедневно 10:00 – 19:00</span>
-        </div>
-        <a href="tel:+79281397663" class="btn btn-gold btn-sm">+7 (928) 139-76-63</a>
+      <div class="topbar-right">
+        <span class="topbar-time">Ежедневно 10:00 – 19:00</span>
+        <a href="tel:+79281397663" class="btn-call-top">+7 (928) 139-76-63</a>
       </div>
     </div>
   </header>
 
-  <!-- Первый экран -->
-  <section id="top" class="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="container hero-container">
-      <div class="hero-left">
-        <div class="hero-badge">
-          <span class="badge-rating">★ 4.9</span>
-          <span>Яндекс Карты · 148+ отзывов · Награда «Хорошее место»</span>
-        </div>
-        <h1>
-          ТОЧНЫЙ 3D СХОД-РАЗВАЛ<br>
-          <span class="text-gold">ЗА 15 МИНУТ</span> В РОСТОВЕ
-        </h1>
-        <p class="hero-desc">
-          Профессиональный <strong>3D-стенд высокой точности</strong>. Настраиваем геометрию до <strong>0.01°</strong> для городских седанов, внедорожников и премиум-класса. Берёмся за сложные случаи: <strong>выравниваем поворотные кулаки и задние балки</strong> после ударов без замены узла.
-        </p>
+  <!-- Полноэкранный Hero -->
+  <section id="top" class="hero-full">
+    <div class="hero-media-bg">
+      <img src="assets/sonata-3d.jpg" alt="3D сход-развал в Ростове-на-Дону">
+      <div class="hero-scrim"></div>
+    </div>
 
-        <div class="hero-cta">
-          <a href="tel:+79281397663" class="btn btn-gold btn-xl">
-            Позвонить: +7 (928) 139-76-63
-          </a>
-          <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn btn-glass btn-xl">
-            Маршрут на Яндекс Картах
-          </a>
-        </div>
-
-        <div class="hero-kpi">
-          <div class="kpi-item">
-            <span class="kpi-num">от 1 500 ₽</span>
-            <span class="kpi-label">Честная цена без доплат</span>
-          </div>
-          <div class="kpi-item">
-            <span class="kpi-num">15 мин</span>
-            <span class="kpi-label">Среднее время на стенде</span>
-          </div>
-          <div class="kpi-item">
-            <span class="kpi-num">0.01°</span>
-            <span class="kpi-label">Точность 3D-камер</span>
-          </div>
-          <div class="kpi-item">
-            <span class="kpi-num">7/7</span>
-            <span class="kpi-label">Работаем без выходных</span>
-          </div>
-        </div>
+    <div class="container hero-inner">
+      <div class="hero-meta">
+        <span>Яндекс Карты: 4.9 / 5</span>
+        <span>·</span>
+        <span>148+ отзывов</span>
+        <span>·</span>
+        <span>Западный (ЗЖМ)</span>
+      </div>
+      <h1>3D Сход-развал в Ростове-на-Дону</h1>
+      <p class="hero-subtitle">
+        Точная регулировка геометрии колёс за 15 минут. Восстанавливаем поворотные кулаки и задние балки после ударов и ДТП без замены узла.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:+79281397663" class="btn-solid">Позвонить: +7 (928) 139-76-63</a>
+        <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn-border-light">Маршрут на карте</a>
       </div>
 
-      <div class="hero-right">
-        <div class="showcase-card">
-          <img src="assets/sonata-3d.jpg" alt="Hyundai Sonata на 3D-стенде сход-развала в Ростове-на-Дону">
-          <div class="showcase-overlay">
-            <span class="showcase-tag">В работе прямо в боксе</span>
-            <p>Контроль всех углов в реальном времени</p>
-          </div>
-        </div>
+      <div class="hero-strip">
+        <div><strong>от 1 500 ₽</strong><span>Легковые и седаны</span></div>
+        <div><strong>15–20 мин</strong><span>Время на 3D-стенде</span></div>
+        <div><strong>0.01°</strong><span>Точность измерений</span></div>
+        <div><strong>7 дней</strong><span>Без выходных</span></div>
       </div>
     </div>
   </section>
 
-  <!-- Интерактивный калькулятор -->
-  <section id="calc" class="section section-surface">
+  <!-- Прайс-лист в виде дилерской таблицы -->
+  <section id="price-list" class="sec-white">
     <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">Предварительный расчёт</span>
-        <h2>Узнайте ориентировочную стоимость и время</h2>
-        <p>Выберите тип автомобиля и задачу — покажем цену до заезда в бокс.</p>
-      </div>
-
-      <div class="calc-box">
-        <div class="calc-controls">
-          <div class="calc-group">
-            <label>1. Класс автомобиля</label>
-            <div class="seg-buttons" id="carTypeGroup">
-              <button type="button" class="seg-btn active" data-mult="1" data-label="Легковой / Седан">Легковой / Седан</button>
-              <button type="button" class="seg-btn" data-mult="1.2" data-label="Кроссовер / Внедорожник">Кроссовер / Джип</button>
-              <button type="button" class="seg-btn" data-mult="1.35" data-label="Премиум (BMW, Porsche, MB)">Премиум / Спорт</button>
-            </div>
-          </div>
-
-          <div class="calc-group">
-            <label>2. Какая задача</label>
-            <div class="seg-buttons" id="taskTypeGroup">
-              <button type="button" class="seg-btn active" data-base="1500" data-time="15–20 минут" data-note="Регулировка схождения и развала на профессиональном 3D-стенде.">3D Сход-развал</button>
-              <button type="button" class="seg-btn" data-base="7000" data-time="40–60 минут" data-note="Выравнивание поворотного кулака после бордюра/ямы/ДТП без покупки нового узла.">Правка кулака</button>
-              <button type="button" class="seg-btn" data-base="12000" data-time="60–90 минут" data-note="Восстановление геометрии задней балки с финальным контролем на 3D-стенде.">Правка задней балки</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="calc-result">
-          <div class="calc-result-top">
-            <span class="calc-res-label">Ориентировочная стоимость:</span>
-            <div class="calc-res-price" id="calcPrice">от 1 500 ₽</div>
-            <div class="calc-res-time">Время в боксе: <strong id="calcTime">15–20 минут</strong></div>
-            <p class="calc-res-note" id="calcNote">Регулировка схождения и развала на профессиональном 3D-стенде.</p>
-          </div>
-          <a href="tel:+79281397663" class="btn btn-gold btn-full">Записаться: +7 (928) 139-76-63</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Услуги и прайс -->
-  <section id="prices" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-kicker">Прайс-лист</span>
-        <h2>Услуги мастерской</h2>
-        <p>Никаких навязанных замен. Сначала проверяем геометрию и называем точную сумму.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <article class="price-card">
-          <div class="price-card-head">
-            <span class="price-badge">Стандарт</span>
-            <h3>3D Сход-развал</h3>
-            <div class="price-amount">от 1 500 ₽</div>
-          </div>
-          <ul class="price-features">
-            <li>Устранение увода руля в сторону</li>
-            <li>Защита резины от неравномерного износа</li>
-            <li>Выставление руля строго по горизонту</li>
-            <li>Распечатка/показ углов до и после</li>
-          </ul>
-          <a href="tel:+79281397663" class="btn btn-outline btn-full">Позвонить и записаться</a>
-        </article>
-
-        <article class="price-card price-card-featured">
-          <div class="price-card-head">
-            <span class="price-badge badge-gold">Экономия до 70%</span>
-            <h3>Правка поворотного кулака</h3>
-            <div class="price-amount">от 7 000 ₽</div>
-          </div>
-          <ul class="price-features">
-            <li>После наезда на бордюр, яму или ДТП</li>
-            <li>Без покупки нового кулака (который стоит 20–45 тыс. ₽)</li>
-            <li>Возвращаем развал и кастер в заводской допуск</li>
-            <li>Обязательный финальный 3D-контроль</li>
-          </ul>
-          <a href="tel:+79281397663" class="btn btn-gold btn-full">Уточнить по вашему авто</a>
-        </article>
-
-        <article class="price-card">
-          <div class="price-card-head">
-            <span class="price-badge">Сложный ремонт</span>
-            <h3>Выравнивание задней балки</h3>
-            <div class="price-amount">от 12 000 ₽</div>
-          </div>
-          <ul class="price-features">
-            <li>Устранение «домика» и перекоса задних колёс</li>
-            <li>Восстановление геометрии без замены балки</li>
-            <li>Точный контроль соосности задней и передней оси</li>
-            <li>Гарантия на выполненную регулировку</li>
-          </ul>
-          <a href="tel:+79281397663" class="btn btn-outline btn-full">Уточнить по вашему авто</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Оборудование и подход -->
-  <section id="tech" class="section section-surface">
-    <div class="container tech-grid">
-      <div class="tech-media">
-        <div class="showcase-card">
-          <img src="assets/bmw-stand.jpg" alt="BMW на 3D-стенде сход-развала с монитором и наградами Яндекс Хорошее место">
-          <div class="showcase-overlay">
-            <span class="showcase-tag">3D-стенд высокой точности</span>
-            <p>Премиальные и сложные авто — ежедневная практика</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="tech-content">
-        <span class="section-kicker">Оборудование и опыт</span>
-        <h2>Почему к нам едут со всего Ростова, Батайска и Аксая</h2>
-        <p class="tech-lead">
-          Профильная мастерская — это когда над вашей машиной работает мастер с многолетним опытом, а не стажёр на поточном СТО.
-        </p>
-
-        <div class="tech-points">
-          <div class="tech-point">
-            <div class="point-num">01</div>
-            <div>
-              <h4>Оптические 3D-камеры высокой точности</h4>
-              <p>Быстрое считывание мишеней без погрешностей, характерных для старых лазерных и кордовых стендов.</p>
-            </div>
-          </div>
-          <div class="tech-point">
-            <div class="point-num">02</div>
-            <div>
-              <h4>Берёмся за то, от чего другие отказываются</h4>
-              <p>Если на обычном СТО вам сказали «меняйте кулак или балку, развал не выводится» — приезжайте, мы это правим.</p>
-            </div>
-          </div>
-          <div class="tech-point">
-            <div class="point-num">03</div>
-            <div>
-              <h4>От Hyundai и Kia до Porsche и Rolls-Royce</h4>
-              <p>Аккуратная работа с дорогими дисками, пневмоподвеской и низким клиренсом.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- Отзывы и FAQ -->
-  <section id="reviews" class="section">
-    <div class="container">
-      <div class="section-header" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;">
+      <div class="sec-head-row">
         <div>
-          <span class="section-kicker">Доверие и ответы</span>
-          <h2>Рейтинг 4.9 на Яндекс Картах</h2>
-          <p>Более 148 реальных оценок и отзывов водителей Ростова-на-Дону и области.</p>
+          <span class="label-mono">Стоимость работ</span>
+          <h2>Прайс-лист мастерской</h2>
         </div>
-        <a href="https://yandex.ru/maps/org/132439086349/reviews/" target="_blank" rel="noopener" class="btn btn-gold btn-lg">Читать отзывы на Яндекс Картах</a>
+        <p class="sec-note">Точную стоимость озвучиваем до заезда на стенд. Без навязанных допработ.</p>
       </div>
 
-      <div class="faq-block">
-        <h3>Частые вопросы</h3>
-        <div class="faq-list">
-          <div class="faq-item">
-            <button type="button" class="faq-q">Сколько времени занимает обычный 3D сход-развал? <span>+</span></button>
-            <div class="faq-a">В среднем 15–20 минут, если болты не закисли. Работаем чётко и без задержек.</div>
+      <div class="price-table">
+        <div class="price-row">
+          <div class="pr-info">
+            <h3>3D Сход-развал (Легковой / Седан)</h3>
+            <p>Регулировка схождения, развала, выставление руля строго по горизонту</p>
           </div>
-          <div class="faq-item">
-            <button type="button" class="faq-q">Нужно ли записываться заранее? <span>+</span></button>
-            <div class="faq-a">Да, нужно записываться заранее по телефону +7 (928) 139-76-63.</div>
+          <div class="pr-time">15–20 мин</div>
+          <div class="pr-val">от 1 500 ₽</div>
+        </div>
+
+        <div class="price-row">
+          <div class="pr-info">
+            <h3>3D Сход-развал (Кроссовер / Внедорожник)</h3>
+            <p>Настройка передней и задней оси, работа с развальными эксцентриками</p>
           </div>
-          <div class="faq-item">
-            <button type="button" class="faq-q">Можно ли выправить кулак или балку без замены? <span>+</span></button>
-            <div class="faq-a">Да, в большинстве случаев после удара о бордюр или яму мы выравниваем узел на спецоборудовании с контролем на 3D-стенде — это в разы дешевле покупки новой детали.</div>
+          <div class="pr-time">20–30 мин</div>
+          <div class="pr-val">от 2 500 ₽</div>
+        </div>
+
+        <div class="price-row">
+          <div class="pr-info">
+            <h3>3D Сход-развал (Премиум / Спорт)</h3>
+            <p>BMW, Mercedes, Porsche, Audi, Rolls-Royce. Бережные захваты без риска для дисков</p>
           </div>
+          <div class="pr-time">25–40 мин</div>
+          <div class="pr-val">от 3 500 ₽</div>
+        </div>
+
+        <div class="price-row price-row-highlight">
+          <div class="pr-info">
+            <h3>Выравнивание поворотного кулака</h3>
+            <p>Правка после ДТП, бордюра или ямы без покупки новой детали (экономия до 70%)</p>
+          </div>
+          <div class="pr-time">40–60 мин</div>
+          <div class="pr-val">от 7 000 ₽</div>
+        </div>
+
+        <div class="price-row">
+          <div class="pr-info">
+            <h3>Выравнивание задней балки</h3>
+            <p>Устранение «домика» колёс и смещения задней оси с финальным 3D-контролем</p>
+          </div>
+          <div class="pr-time">60–90 мин</div>
+          <div class="pr-val">от 12 000 ₽</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Компактный калькулятор -->
+  <section id="calc" class="sec-gray">
+    <div class="container">
+      <div class="calc-panel">
+        <div class="calc-left">
+          <span class="label-mono">Быстрый расчёт</span>
+          <h2>Рассчитайте стоимость и время</h2>
+
+          <div class="calc-block">
+            <span class="calc-lbl">Класс автомобиля</span>
+            <div class="seg-buttons" id="carTypeGroup">
+              <button type="button" class="seg-btn active" data-mult="1">Легковой / Седан</button>
+              <button type="button" class="seg-btn" data-mult="1.2">Кроссовер / Джип</button>
+              <button type="button" class="seg-btn" data-mult="1.35">Премиум / Спорт</button>
+            </div>
+          </div>
+
+          <div class="calc-block">
+            <span class="calc-lbl">Задача</span>
+            <div class="seg-buttons" id="taskTypeGroup">
+              <button type="button" class="seg-btn active" data-base="1500" data-time="15–20 минут" data-note="Регулировка углов колёс на профессиональном 3D-стенде.">3D Сход-развал</button>
+              <button type="button" class="seg-btn" data-base="7000" data-time="40–60 минут" data-note="Выравнивание поворотного кулака без замены узла.">Правка кулака</button>
+              <button type="button" class="seg-btn" data-base="12000" data-time="60–90 минут" data-note="Восстановление геометрии задней балки с 3D-контролем.">Правка балки</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-right">
+          <div>
+            <span class="label-mono-light">Предварительно</span>
+            <div class="calc-price-big" id="calcPrice">от 1 500 ₽</div>
+            <div class="calc-time-line">Время: <strong id="calcTime">15–20 минут</strong></div>
+            <p class="calc-desc-line" id="calcNote">Регулировка углов колёс на профессиональном 3D-стенде.</p>
+          </div>
+          <a href="tel:+79281397663" class="btn-solid btn-block">Записаться: +7 (928) 139-76-63</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Асимметричный блок: оборудование и сложный ремонт -->
+  <section id="complex" class="sec-dark">
+    <div class="container split-editorial">
+      <div class="editorial-img">
+        <img src="assets/bmw-stand.jpg" alt="BMW на 3D-стенде в Ростове-на-Дону">
+      </div>
+      <div class="editorial-text">
+        <span class="label-mono-light">Профильная мастерская</span>
+        <h2>Решаем то, от чего другие СТО отказываются</h2>
+        <p class="ed-lead">
+          В обычных автосервисах при ушедшем развале или кастере сразу отправляют покупать новый кулак или заднюю балку. Мы восстанавливаем геометрию на месте и проверяем результат на 3D-стенде.
+        </p>
+
+        <div class="ed-list">
+          <div class="ed-item">
+            <h4>Работаем с любыми авто</h4>
+            <p>От Hyundai, Kia и Lada Vesta/Largus до BMW, Porsche, Mercedes и Rolls-Royce.</p>
+          </div>
+          <div class="ed-item">
+            <h4>Предварительная запись</h4>
+            <p>Принимаем ежедневно с 10:00 до 19:00 по записи, чтобы вы не теряли время в очереди.</p>
+          </div>
+          <div class="ed-item">
+            <h4>Репутация 4.9 на Яндекс Картах</h4>
+            <p>Более 148 отзывов реальных водителей и отметка «Хорошее место».</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы и частые вопросы -->
+  <section id="reviews" class="sec-white">
+    <div class="container">
+      <div class="sec-head-row" style="margin-bottom:32px;">
+        <div>
+          <span class="label-mono">Доверие и ответы</span>
+          <h2>Рейтинг 4.9 · 148+ отзывов</h2>
+        </div>
+        <a href="https://yandex.ru/maps/org/132439086349/reviews/" target="_blank" rel="noopener" class="btn-border-dark">Читать отзывы на Яндекс Картах</a>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-q">Сколько времени занимает обычный 3D сход-развал? <span>+</span></button>
+          <div class="faq-a">В среднем 15–20 минут, если регулировочные болты не закисли.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q">Нужно ли записываться заранее? <span>+</span></button>
+          <div class="faq-a">Да, нужно записываться заранее по телефону +7 (928) 139-76-63.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q">Можно ли выправить кулак или балку без замены? <span>+</span></button>
+          <div class="faq-a">Да, в большинстве случаев после удара о бордюр или яму мы выравниваем узел на спецоборудовании с контролем на 3D-стенде — это в разы дешевле покупки новой детали.</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Контакты и карта -->
-  <section id="contacts" class="section section-surface">
-    <div class="container contacts-wrap">
-      <div class="contacts-left">
-        <span class="section-kicker">Контакты</span>
-        <h2>Ждём вас на Западном</h2>
-        <div class="contact-rows">
-          <div class="contact-row">
-            <span>Адрес</span>
-            <strong>г. Ростов-на-Дону, Гарнизонный переулок, 4</strong>
-            <small>Западный жилой массив (ЗЖМ), ориентир — рядом «Вкусно — и точка»</small>
-          </div>
-          <div class="contact-row">
+  <section id="contacts" class="sec-gray">
+    <div class="container contacts-editorial">
+      <div class="contacts-col">
+        <span class="label-mono">Как нас найти</span>
+        <h2>г. Ростов-на-Дону, Гарнизонный переулок, 4</h2>
+        <p class="contacts-sub">Западный жилой массив (ЗЖМ), ориентир — рядом «Вкусно — и точка»</p>
+
+        <div class="contact-specs">
+          <div>
             <span>График работы</span>
-            <strong>Ежедневно с 10:00 до 19:00</strong>
-            <small>Без перерывов и выходных</small>
+            <strong>Ежедневно, 10:00 – 19:00</strong>
           </div>
-          <div class="contact-row">
+          <div>
             <span>Телефон для записи</span>
-            <a href="tel:+79281397663" class="big-phone">+7 (928) 139-76-63</a>
+            <a href="tel:+79281397663" class="phone-huge">+7 (928) 139-76-63</a>
           </div>
         </div>
-        <div class="contacts-btns">
-          <a href="tel:+79281397663" class="btn btn-gold btn-xl">Позвонить сейчас</a>
-          <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn btn-glass btn-xl">Построить маршрут</a>
+
+        <div class="contacts-actions">
+          <a href="tel:+79281397663" class="btn-solid">Позвонить сейчас</a>
+          <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn-border-dark">Открыть в Яндекс Картах</a>
         </div>
       </div>
 
-      <div class="contacts-right">
+      <div class="contacts-map-box">
         <iframe
           src="https://yandex.ru/map-widget/v1/?ll=39.606542%2C47.233670&z=16&pt=39.606542,47.233670,pm2rdm"
           width="100%"
@@ -325,14 +267,17 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>© 2026 3D Сход-развал · Ростов-на-Дону, Гарнизонный пер., 4</span>
-      <div style="display:flex;gap:18px;flex-wrap:wrap;"><a href="/katalog/">Все услуги и районы</a><a href="https://yandex.ru/maps/org/132439086349" target="_blank" rel="noopener">Отзывы на Яндекс Картах (4.9 ★)</a></div>
+      <div class="footer-links">
+        <a href="/katalog/">Все услуги и районы</a>
+        <a href="https://yandex.ru/maps/org/132439086349" target="_blank" rel="noopener">Яндекс Карты (4.9 ★)</a>
+      </div>
     </div>
   </footer>
 
   <!-- Мобильная нижняя панель -->
   <div class="mobile-dock">
-    <a href="tel:+79281397663" class="btn btn-gold">Позвонить</a>
-    <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn btn-glass">Маршрут</a>
+    <a href="tel:+79281397663" class="btn-solid">Позвонить</a>
+    <a href="https://yandex.ru/maps?ll=39.606542%2C47.23367&mode=routes&rtext=~47.23367%2C39.606542&z=15" target="_blank" rel="noopener" class="btn-border-light">Маршрут</a>
   </div>
 
   <script src="app.js"></script>
